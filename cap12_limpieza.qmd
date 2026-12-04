@@ -57,6 +57,9 @@ dataset = read_excel("datos/cap12/datos_suelo_EC.xlsx")
 ```{r, warning=FALSE}
 df= data.frame(dataset) %>% type.convert(na.strings = "NA", as.is = TRUE) 
 
+# Se guarda el dataframe original, tal como se leyó del Excel, en formato de R (RDS)
+saveRDS(df, "datos/cap12/datos_suelo_EC.rds")
+
 df$PDIS %>% pastecs::stat.desc()
 
 ```
@@ -133,6 +136,9 @@ df$Carbono = Carbono
 
 # Ver el dataframe resultante
 head(df)
+
+# Se guarda el dataframe limpio para poder continuar desde la exploración sin repetir la limpieza
+saveRDS(df, "datos/cap12/datos_suelo_limpios.rds")
 ```
 :::
 

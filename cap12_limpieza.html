@@ -359,7 +359,7 @@ pre > code.sourceCode > span > a:first-child::before { text-decoration: underlin
 <div class="cell">
 <div class="code-copy-outer-scaffold"><div class="sourceCode cell-code" id="cb3"><pre class="sourceCode r code-with-copy"><code class="sourceCode r"><span id="cb3-1"><a href="#cb3-1" aria-hidden="true" tabindex="-1"></a>df<span class="ot">=</span> <span class="fu">data.frame</span>(dataset) <span class="sc">%&gt;%</span> <span class="fu">type.convert</span>(<span class="at">na.strings =</span> <span class="st">"NA"</span>, <span class="at">as.is =</span> <span class="cn">TRUE</span>) </span>
 <span id="cb3-2"><a href="#cb3-2" aria-hidden="true" tabindex="-1"></a></span>
-<span id="cb3-3"><a href="#cb3-3" aria-hidden="true" tabindex="-1"></a><span class="co"># Se guarda el dataframe original, tal como se leyó del Excel, en formato de R (RDS)</span></span>
+<span id="cb3-3"><a href="#cb3-3" aria-hidden="true" tabindex="-1"></a><span class="co">#Se guarda el dataframe en formato RDS</span></span>
 <span id="cb3-4"><a href="#cb3-4" aria-hidden="true" tabindex="-1"></a><span class="fu">saveRDS</span>(df, <span class="st">"datos/cap12/datos_suelo_EC.rds"</span>)</span>
 <span id="cb3-5"><a href="#cb3-5" aria-hidden="true" tabindex="-1"></a></span>
 <span id="cb3-6"><a href="#cb3-6" aria-hidden="true" tabindex="-1"></a>df<span class="sc">$</span>PDIS <span class="sc">%&gt;%</span> pastecs<span class="sc">::</span><span class="fu">stat.desc</span>()</span></code></pre></div><button title="Copy to Clipboard" class="code-copy-button"><i class="bi"></i></button></div>
@@ -1024,9 +1024,6 @@ coef.var     4.665296e-02    0.5957039 1.062590e-03</code></pre>
 <section id="librería-mpspline2" class="level3" data-number="13.3.1">
 <h3 data-number="13.3.1" class="anchored" data-anchor-id="librería-mpspline2"><span class="header-section-number">13.3.1</span> Librería mpspline2</h3>
 <p>Para realizar el Spline en R, se utiliza la librería <code>mpspline2</code>, mediante la función <code>mpspline()</code>, la cual ajusta la función y preserva la masa (picnofiláctica) a datos de perfil de suelo. La función toma un <code>data.frame</code> con el identificador del perfil, la profundidad superior, la profundidad inferior y la propiedad, y devuelve los valores estimados para las profundidades estándar definidas.</p>
-<blockquote class="blockquote">
-<p>Nota: la versión original de este capítulo usaba la función <code>ea_spline()</code> de la librería <code>ithir</code>, que ya no se puede instalar. <code>mpspline2</code> implementa el mismo método (<em>equal-area spline</em>, Bishop et al., 1999).</p>
-</blockquote>
 <div class="callout callout-style-default callout-note callout-titled">
 <div class="callout-header d-flex align-content-center collapsed" data-bs-toggle="collapse" data-bs-target=".callout-15-contents" aria-controls="callout-15" aria-expanded="false" aria-label="Toggle callout">
 <div class="callout-icon-container">

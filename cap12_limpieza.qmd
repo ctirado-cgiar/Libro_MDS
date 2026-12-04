@@ -57,7 +57,7 @@ dataset = read_excel("datos/cap12/datos_suelo_EC.xlsx")
 ```{r, warning=FALSE}
 df= data.frame(dataset) %>% type.convert(na.strings = "NA", as.is = TRUE) 
 
-# Se guarda el dataframe original, tal como se leyó del Excel, en formato de R (RDS)
+#Se guarda el dataframe en formato RDS
 saveRDS(df, "datos/cap12/datos_suelo_EC.rds")
 
 df$PDIS %>% pastecs::stat.desc()
@@ -268,8 +268,6 @@ Al suavizar dichas fluctuaciones de los datos, el spline proporciona una represe
 ### Librería mpspline2
 
 Para realizar el Spline en R, se utiliza la librería `mpspline2`, mediante la función `mpspline()`, la cual ajusta la función y preserva la masa (picnofiláctica) a datos de perfil de suelo. La función toma un `data.frame` con el identificador del perfil, la profundidad superior, la profundidad inferior y la propiedad, y devuelve los valores estimados para las profundidades estándar definidas.
-
-> Nota: la versión original de este capítulo usaba la función `ea_spline()` de la librería `ithir`, que ya no se puede instalar. `mpspline2` implementa el mismo método (*equal-area spline*, Bishop et al., 1999).
 
 ::: {.callout-note collapse="true"}
 # Spline

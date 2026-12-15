@@ -3,7 +3,7 @@
 ::: {.callout-tip}
 ## Datos de este capítulo
 
-Los archivos que usa este capítulo están en [datos/cap12](https://github.com/ctirado-cgiar/Libro_MDS/tree/main/datos/cap12) · [datos/covariables](https://github.com/ctirado-cgiar/Libro_MDS/tree/main/datos/covariables).
+Los archivos que usa este capítulo están en [datos/cap12](https://github.com/ctirado-cgiar/Libro_MDS/tree/main/datos/cap12) y [datos/covariables](https://github.com/ctirado-cgiar/Libro_MDS/tree/main/datos/covariables).
 
 Para ejecutar el código, descarga el proyecto completo ([Libro_MDS.zip](https://github.com/ctirado-cgiar/Libro_MDS/archive/refs/heads/main.zip)), descomprímelo y ábrelo en RStudio con `DSM.Rproj`. Las rutas del código funcionan tal cual.
 :::

@@ -332,7 +332,7 @@ head(valores)
 En la siguiente carpeta podrás descargar el archivo que se utilizarán para el ejercicio:
 
 ```{r}
-copia_este_link_en_el_navegador= "https://drive.google.com/drive/folders/1l7sgm2b0D9Hp8trHZvmVBs3eEYx1AjJl?usp=sharing"
+copia_este_link_en_el_navegador= "https://github.com/ctirado-cgiar/Libro_MDS/tree/main/datos/cap08/ejercicio"
 ```
 
 En el archivo "horizontes" se encuentran los puntos de muestreo tomados en campo y en "Watersheds" se encuentran las 3 cuencas visualizadas en el ejercicio.

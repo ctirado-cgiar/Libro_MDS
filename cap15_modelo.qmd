@@ -3,7 +3,7 @@
 ::: {.callout-tip}
 ## Datos de este capítulo
 
-Los archivos que usa este capítulo están en [datos/cap15](https://github.com/ctirado-cgiar/Libro_MDS/tree/main/datos/cap15) · [datos/covariables](https://github.com/ctirado-cgiar/Libro_MDS/tree/main/datos/covariables).
+Los archivos que usa este capítulo están en [datos/cap15](https://github.com/ctirado-cgiar/Libro_MDS/tree/main/datos/cap15) y [datos/covariables](https://github.com/ctirado-cgiar/Libro_MDS/tree/main/datos/covariables).
 
 Para ejecutar el código, descarga el proyecto completo ([Libro_MDS.zip](https://github.com/ctirado-cgiar/Libro_MDS/archive/refs/heads/main.zip)), descomprímelo y ábrelo en RStudio con `DSM.Rproj`. Las rutas del código funcionan tal cual.
 :::
@@ -237,8 +237,6 @@ best_rf_random_tun_VSURF
 ### Random Forest con las covariables seleccionadas mediante VIF
 
 ```{r}
-#| output: false
-#| echo: false
 
 data=data.frame(data_sf[(data_VIF)])
 

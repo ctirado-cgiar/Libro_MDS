@@ -1,10 +1,18 @@
 project:
   type: book
 
+lang: es
+date-format: "D MMM YYYY"
+
+language:
+  title-block-author-single: "Autor"
+  title-block-published: "Creado"
+  title-block-modified: "Actualizado"
+
 book:
   title: "Mapeo Digital de Suelos"
   author: "Alianza de Bioversity International y el CIAT"
-  date: "11/26/2025"
+  date: "2025-11-26"
   chapters:
   
     
@@ -35,6 +43,7 @@ bibliography: references.bib
 format:
   html:
     theme: cosmo
+    css: styles.css
     toc: true
     args: ["--headless=new"]
     number-sections: true
@@ -43,7 +52,6 @@ format:
     colorlinks: true
 
 editor: visual
-
 
 execute:
   freeze: auto

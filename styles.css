@@ -1,0 +1,11 @@
+/* Portada: Autor, Actualizado y Creado en una sola fila */
+.quarto-title-meta {
+  display: flex !important;
+  flex-wrap: wrap;
+  column-gap: 2.5rem;
+  row-gap: 0.5rem;
+}
+.quarto-title-meta > div:nth-child(1) { order: 1; }  /* Autor */
+.quarto-title-meta > div:nth-child(3) { order: 2; }  /* Actualizado */
+.quarto-title-meta > div:nth-child(2) { order: 3; }  /* Creado */
+.quarto-title-meta-contents p { white-space: nowrap; }
